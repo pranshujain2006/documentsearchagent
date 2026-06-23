@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+mistralai
+qdrant-client
+pypdf
+python-dotenv
+langchain-text-splitters
+python-multipart
